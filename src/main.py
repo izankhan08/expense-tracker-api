@@ -18,7 +18,7 @@ def home():
     }
 
 
-# Add Expense
+
 @app.post("/expenses")
 def add_expense(expense: Expense):
     expenses = load_expenses()
@@ -40,7 +40,7 @@ def add_expense(expense: Expense):
     }
 
 
-# View Expenses
+
 @app.get("/expenses")
 def get_expenses(category: Optional[str] = None):
     expenses = load_expenses()
@@ -55,7 +55,7 @@ def get_expenses(category: Optional[str] = None):
     return expenses
 
 
-# Summary
+
 @app.get("/expenses/summary")
 def get_summary():
     expenses = load_expenses()
@@ -79,7 +79,7 @@ def get_summary():
     }
 
 
-# Delete Expense
+
 @app.delete("/expenses/{expense_id}")
 def delete_expense(expense_id: int):
     expenses = load_expenses()
