@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-# JSON file ka path
+
 DATA_FILE = Path(__file__).parent / "expenses.json"
 
 
